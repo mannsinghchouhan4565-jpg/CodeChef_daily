@@ -66,7 +66,7 @@ Om
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:24:48.195Z  
+**Submitted:** 2026-12-05T11:25:57.595Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
