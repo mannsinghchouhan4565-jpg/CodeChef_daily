@@ -1,0 +1,37 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+      int T;
+      cin >> T;
+      while(T--){
+          int X;
+          cin >> X;
+          int r1=60*X,r2=40*X,r3=55*X;
+          string results; 
+          cin >> results;
+          int count1=0,count2=0;
+          for(int i=0 ; results[i]!='\0' ; i++ ){
+              if(results[i]=='C'){
+                  count1+=2;
+              }
+              else if(results[i]=='N'){
+                  count2+=2;
+              }
+              else {
+                  count1++;
+                  count2++;
+              }
+          }
+          if(count1>count2){
+              cout << r1 << "\n";
+          }
+          else if(count1<count2){
+              cout << r2 << "\n";
+          }
+          else{
+              cout << r3 << "\n";
+          }
+     }
+}
