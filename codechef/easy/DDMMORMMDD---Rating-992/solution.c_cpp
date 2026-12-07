@@ -1,0 +1,28 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t;
+    cin>>t;
+    while(t--){
+        string s;
+        cin>>s;
+        stringstream ss(s);
+        string part;
+        vector<int> nums;
+        // your code goes here
+        while (getline(ss, part , '/')){
+            nums.push_back(stoi(part));
+        }
+        if (nums[0]>12){
+            cout << "DD/MM/YYYY" << "\n";
+        }
+        else if (nums[1]>12){
+            cout << "MM/DD/YYYY" << "\n";
+        }
+        else {
+            cout << "BOTH" << "\n";
+        }
+    }
+
+}
