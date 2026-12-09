@@ -57,67 +57,58 @@ NO
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T12:10:11.177Z  
+**Submitted:** 2026-12-09T12:33:36.067Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
-bool isSpecial(char c) {
-    return (c == '@' || c == '#' || c == '%' || c == '&' || c == '?');
+int main() {
+	// your code goes here
+     int T;
+     cin >> T;
+     int c1,c2,c3,c4,c5,l;
+    
+     while(T--){
+          c1=c2=c3=c4=c5=0;
+         string s;
+         cin >> s;
+         l=s.length();
+         for(int i=0; i<s.length() ;i++){
+            
+                
+                if (s[i] >= 97 && s[i] <= 122){
+                c1=1;}
+                
+                else if (s[i-1] >= 48 && s[i-1] <= 57){
+                c2=1;
+         }
+                else if ( s[i] >= 65 && s[i] <= 90){
+                c3=1;}
+                
+                else if ( s[i]== 35 || s[i]== 37 || s[i]== 38 || s[i]== 63 || s[i]== 64 ){
+                c4=1;
+         }
+         
+        
+            }
+         
+         if(l>=10){
+             c5=1;
+         }
+         else{
+             c5=0;
+         }
+         
+         if(c1==1 && c2==1 && c3==1 && c4==1 && c5==1 ){
+             cout << "YES" << "\n";
+         }
+         else{
+              cout << "NO" << "\n";
+         }
+     }
 }
 
-int main() {
-    int T;
-    cin >> T;
-    
-    while(T--) {
-        string s;
-        cin >> s;
-        
-        int n = s.length();
-        int c1 = 0; // At least one lower case letter
-        int c2 = 0; // At least one digit strictly inside
-        int c3 = 0; // At least one upper case letter strictly inside
-        int c4 = 0; // At least one special character strictly inside
-        int c5 = 0; // Length >= 10
-        
-        if (n >= 10) {
-            c5 = 1;
-        }
-        
-        for (int i = 0; i < n; i++) {
-            // Condition 1: Lower case anywhere
-            if (s[i] >= 'a' && s[i] <= 'z') {
-                c1 = 1;
-            }
-            
-            // Conditions 2, 3, 4: Must be strictly inside (not first or last)
-            if (i > 0 && i < n - 1) {
-                // Digit
-                if (s[i] >= '0' && s[i] <= '9') {
-                    c2 = 1;
-                }
-                // Upper case
-                if (s[i] >= 'A' && s[i] <= 'Z') {
-                    c3 = 1;
-                }
-                // Special character
-                if (isSpecial(s[i])) {
-                    c4 = 1;
-                }
-            }
-        }
-        
-        if (c1 == 1 && c2 == 1 && c3 == 1 && c4 == 1 && c5 == 1) {
-            cout << "YES\n";
-        } else {
-            cout << "NO\n";
-        }
-    }
-    
-    return 0;
-}
 ```
 
 ---
