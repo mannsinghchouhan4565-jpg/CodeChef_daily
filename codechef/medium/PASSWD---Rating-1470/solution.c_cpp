@@ -1,0 +1,58 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+bool isSpecial(char c) {
+    return (c == '@' || c == '#' || c == '%' || c == '&' || c == '?');
+}
+
+int main() {
+    int T;
+    cin >> T;
+    
+    while(T--) {
+        string s;
+        cin >> s;
+        
+        int n = s.length();
+        int c1 = 0; // At least one lower case letter
+        int c2 = 0; // At least one digit strictly inside
+        int c3 = 0; // At least one upper case letter strictly inside
+        int c4 = 0; // At least one special character strictly inside
+        int c5 = 0; // Length >= 10
+        
+        if (n >= 10) {
+            c5 = 1;
+        }
+        
+        for (int i = 0; i < n; i++) {
+            // Condition 1: Lower case anywhere
+            if (s[i] >= 'a' && s[i] <= 'z') {
+                c1 = 1;
+            }
+            
+            // Conditions 2, 3, 4: Must be strictly inside (not first or last)
+            if (i > 0 && i < n - 1) {
+                // Digit
+                if (s[i] >= '0' && s[i] <= '9') {
+                    c2 = 1;
+                }
+                // Upper case
+                if (s[i] >= 'A' && s[i] <= 'Z') {
+                    c3 = 1;
+                }
+                // Special character
+                if (isSpecial(s[i])) {
+                    c4 = 1;
+                }
+            }
+        }
+        
+        if (c1 == 1 && c2 == 1 && c3 == 1 && c4 == 1 && c5 == 1) {
+            cout << "YES\n";
+        } else {
+            cout << "NO\n";
+        }
+    }
+    
+    return 0;
+}
