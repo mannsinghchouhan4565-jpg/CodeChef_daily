@@ -43,7 +43,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T12:30:19.159Z  
+**Submitted:** 2026-12-10T12:30:48.299Z  
 
 ```c_cpp
 long long stringToNumber(const string& str) {
