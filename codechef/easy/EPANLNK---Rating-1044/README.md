@@ -56,7 +56,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T12:36:20.966Z  
+**Submitted:** 2026-12-12T12:37:12.858Z  
 
 ```c_cpp
 #include <iostream>
@@ -64,19 +64,13 @@ Output
 using namespace std;
 
 int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
 
     int t;
     cin >> t;
     while (t--) {
         string n;
         cin >> n;
-        int rem = 0;
-        for (char c : n) {
-            rem = (rem * 10 + (c - '0')) % 20;
-        }
-        cout << rem << '\n';
+       
     }
     return 0;
 }
