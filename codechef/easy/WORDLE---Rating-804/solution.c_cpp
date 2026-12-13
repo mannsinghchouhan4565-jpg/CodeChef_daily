@@ -1,0 +1,20 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+      int t;
+    cin >> t;
+    while (t--) {
+        string s, guess, result = "";
+        cin >> s >> guess;
+        for (int i = 0; i < 5; i++) {
+            if (s[i] == guess[i]) {
+                result += 'G';
+            } else {
+                result += 'B';
+            }
+        }
+        cout << result << "\n";
+    }}
+    
